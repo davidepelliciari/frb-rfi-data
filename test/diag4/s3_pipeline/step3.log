@@ -1,0 +1,33 @@
+$ /opt/anaconda3/envs/FRB/bin/python3 /jbod/codes/frb-rfi-clean/tools/rfi_impulses.py /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/tmp/ag278m_mc_no0004_processed.step2.fil /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil
+/data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/tmp/ag278m_mc_no0004_processed.step2.fil: 256 canali (248 attivi), tsamp 16 us, 1199.0 s, 8 bit
+  soglie [8.0, 6.0], boxcar 1..2048 campioni, 16 sottobande, veto DM 15-1000
+  t=     4.0 s (  0.3%): eventi 290, rimossi 290, protetti 0  (2 s, veto 0 s)
+  t=    68.0 s (  5.7%): eventi 3102, rimossi 3094, protetti 8  (35 s, veto 10 s)
+  t=   128.0 s ( 10.7%): eventi 5500, rimossi 5483, protetti 17  (66 s, veto 21 s)
+  t=   176.0 s ( 14.7%): eventi 7611, rimossi 7557, protetti 54  (96 s, veto 34 s)
+  t=   224.0 s ( 18.7%): eventi 10002, rimossi 9890, protetti 112  (128 s, veto 48 s)
+  t=   272.0 s ( 22.7%): eventi 12662, rimossi 12544, protetti 118  (159 s, veto 62 s)
+  t=   312.0 s ( 26.0%): eventi 16510, rimossi 16350, protetti 160  (189 s, veto 77 s)
+  t=   372.0 s ( 31.0%): eventi 18728, rimossi 18547, protetti 181  (221 s, veto 88 s)
+  t=   432.0 s ( 36.0%): eventi 20973, rimossi 20765, protetti 208  (251 s, veto 97 s)
+  t=   488.0 s ( 40.7%): eventi 23663, rimossi 23432, protetti 231  (282 s, veto 108 s)
+  t=   540.0 s ( 45.0%): eventi 26004, rimossi 25747, protetti 257  (314 s, veto 121 s)
+  t=   576.0 s ( 48.0%): eventi 27975, rimossi 27693, protetti 282  (344 s, veto 138 s)
+  t=   616.0 s ( 51.4%): eventi 29878, rimossi 29583, protetti 295  (376 s, veto 155 s)
+  t=   664.0 s ( 55.4%): eventi 32204, rimossi 31896, protetti 308  (408 s, veto 169 s)
+  t=   716.0 s ( 59.7%): eventi 35468, rimossi 35137, protetti 331  (439 s, veto 181 s)
+  t=   768.0 s ( 64.1%): eventi 39101, rimossi 38737, protetti 364  (470 s, veto 194 s)
+  t=   816.0 s ( 68.1%): eventi 41810, rimossi 41405, protetti 405  (501 s, veto 207 s)
+  t=   868.0 s ( 72.4%): eventi 44041, rimossi 43588, protetti 453  (532 s, veto 220 s)
+  t=   900.0 s ( 75.1%): eventi 46620, rimossi 46112, protetti 508  (565 s, veto 240 s)
+  t=   948.0 s ( 79.1%): eventi 48974, rimossi 48419, protetti 555  (597 s, veto 255 s)
+  t=   988.0 s ( 82.4%): eventi 52390, rimossi 51810, protetti 580  (627 s, veto 269 s)
+  t=  1016.0 s ( 84.7%): eventi 57065, rimossi 56441, protetti 624  (664 s, veto 294 s)
+  t=  1040.0 s ( 86.7%): eventi 60807, rimossi 60087, protetti 720  (697 s, veto 317 s)
+  t=  1068.0 s ( 89.1%): eventi 64071, rimossi 63063, protetti 1008  (731 s, veto 340 s)
+  t=  1104.0 s ( 92.1%): eventi 67003, rimossi 65959, protetti 1044  (764 s, veto 359 s)
+  t=  1140.0 s ( 95.1%): eventi 69244, rimossi 68063, protetti 1181  (795 s, veto 377 s)
+  t=  1176.0 s ( 98.1%): eventi 71821, rimossi 70603, protetti 1218  (830 s, veto 397 s)
+  t=  1199.0 s (100.0%): eventi 72747, rimossi 71526, protetti 1221  (841 s, veto 401 s)
+Fatto in 841 s. Eventi 72747: rimossi 71526 (di cui 40698 per la scorciatoia 'stretti'), protetti 1221. Dati sostituiti: 3.369%
+Riassunto: /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.impulses.json

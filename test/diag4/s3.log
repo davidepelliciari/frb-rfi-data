@@ -1,0 +1,11 @@
+Pipeline di pulizia: /data/PROC/GEM/NEWMAG_2/filterbanks/ag278m_mc_no0004_processed.fil
+  -> /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil
+  step [1, 2, 3], codice fca5df6, diagnostica in /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline
+[13:52:51] step 1 (pulizia di base (maschera, normalizzazione, celle anomale)) ...
+           fatto in 8.1 min. canali mascherati 8, salti di guadagno 1366, celle sostituite 0.075%
+[14:00:57] step 2 (RFI periodico) ...
+           fatto in 9.6 min. righe periodiche 56 -> 1
+[14:10:35] step 3 (impulsi a DM 0) ...
+           fatto in 14.0 min. eventi 72747, rimossi 71526, protetti 1221, dati sostituiti 3.37%
+Completato in 31.8 min: /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil
+Riassunto: /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/pipeline.json

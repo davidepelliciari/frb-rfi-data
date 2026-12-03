@@ -1,0 +1,95 @@
+{
+  "command": "/opt/anaconda3/envs/FRB/bin/python3 /jbod/codes/frb-rfi-clean/tools/rfi_pipeline.py /data/PROC/GEM/NEWMAG_2/filterbanks/ag278m_mc_no0004_processed.fil /data/PROC/GEM/NEWMAG_2/DIAG4/s3/ --steps 1 2 3",
+  "started": "2026-12-03T13:52:51",
+  "code_version": "fca5df6",
+  "input": "/data/PROC/GEM/NEWMAG_2/filterbanks/ag278m_mc_no0004_processed.fil",
+  "output": "/data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil",
+  "steps": {
+    "1": {
+      "tool": "rfi_clean.py",
+      "args": "",
+      "runtime_s": 485.7,
+      "log": "/data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/step1.log",
+      "summary": {
+        "masked_channels": {
+          "121": [
+            "kurtosis z=+6.5"
+          ],
+          "122": [
+            "kurtosis z=+10.0"
+          ],
+          "123": [
+            "kurtosis z=+12.4",
+            "outlier 0.18%"
+          ],
+          "124": [
+            "rumore z=-5.5",
+            "kurtosis z=+15.3",
+            "outlier 0.20%"
+          ],
+          "125": [
+            "kurtosis z=+13.4",
+            "outlier 0.19%"
+          ],
+          "126": [
+            "kurtosis z=+10.9",
+            "outlier 0.16%"
+          ],
+          "127": [
+            "kurtosis z=+6.7"
+          ],
+          "185": [
+            "kurtosis z=+5.4",
+            "outlier 0.15%"
+          ]
+        },
+        "n_changepoints": 1366,
+        "frac_cells_replaced": 0.0007493122179620128,
+        "runtime_s": 484.84689474105835
+      }
+    },
+    "2": {
+      "tool": "rfi_periodic.py",
+      "args": "",
+      "runtime_s": 576.6,
+      "log": "/data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/step2.log",
+      "summary": {
+        "n_lines_before": 56,
+        "n_lines_after": 1,
+        "runtime_s": 576.4187090396881,
+        "families": [
+          {
+            "f0_hz": 50.00000058622172,
+            "n_lines": 55,
+            "protected": false
+          },
+          {
+            "f0_hz": 31003.171848861082,
+            "n_lines": 1,
+            "protected": true
+          },
+          {
+            "f0_hz": 31003.171844662247,
+            "n_lines": 1,
+            "protected": true
+          }
+        ]
+      }
+    },
+    "3": {
+      "tool": "rfi_impulses.py",
+      "args": "",
+      "runtime_s": 841.6,
+      "log": "/data/PROC/GEM/NEWMAG_2/DIAG4/s3/ag278m_mc_no0004_processed.fil.pipeline/step3.log",
+      "summary": {
+        "events": 72747,
+        "removed": 71526,
+        "protected": 1221,
+        "frac_data_replaced": 0.03369227531563806,
+        "runtime_s": 841.284380197525
+      }
+    }
+  },
+  "status": "completato",
+  "runtime_s": 1906.8
+}
